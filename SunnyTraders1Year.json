@@ -1,0 +1,10 @@
+{
+  "ShowDate": "06/04/28",
+  "Title": "LICENSE REMINDER",
+  "Subtitle": "Dear Customer Only 1 month Is Left Before Your License Expires Please Make Sure To Renew Your License On Time Otherwise Your Software Will Stop Working",
+  "Button1": "ADMIN",
+  "Button1Url": "https://wa.me/message/UIMQ3JBZXMN5M1",
+  "2Button": True,
+  "ShowTimer": false,
+  "TargetTime": "2025-12-30 18:00:00"
+}
